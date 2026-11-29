@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "steps": {
+    "render": "done",
+    "line_messaging": "@896sfzmt",
+    "line_login": "done",
+    "supabase_project": "hhcubvixldieuwdeqnwc",
+    "database": "done",
+    "liff": "2012851386-hJy4aJer",
+    "supabase_secrets": "done",
+    "functions": "done",
+    "webhook": {
+      "success": true,
+      "status": 200,
+      "reason": "OK"
+    },
+    "owner_menu": "ready",
+    "liff_config": "done"
+  },
+  "finished_at": "2026-11-29T03:14:27.502Z",
+  "px": "oa56d0bb",
+  "pages_url": "https://ptgaminglife.github.io/Testbiz/",
+  "project_ref": "hhcubvixldieuwdeqnwc",
+  "basic_id": "@896sfzmt",
+  "liff_url": "https://liff.line.me/2012851386-hJy4aJer"
+}
